@@ -6,6 +6,6 @@ The page lays out four service areas (evaluation and research, evidence capacity
 
 ## Viewing it
 
-Open `index.html` in a browser. It's a single static file with its styles included, so there's nothing to install.
+Open `index.html` in a browser. It's a single static file that loads Tailwind CSS and Font Awesome from a CDN, so there's nothing to install.
 
 This is a design concept, not a live site: the navigation and "Learn more" links don't lead anywhere yet.
